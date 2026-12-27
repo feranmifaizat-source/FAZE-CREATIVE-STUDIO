@@ -180,14 +180,14 @@ const whatsappNumber = "234XXXXXXXXXX";
 
 const whatsappLink = document.getElementById("whatsapp-link");
 
-whatsappLink.href = `https://wa.me/${whatsappNumber}`;
+whatsappLink.href = `https://wa.me/${2348165188647}`;
 
 
 // EMAIL CONFIGURATION
 
 // Replace with your actual business Gmail.
 
-const businessEmail = "yourbusiness@gmail.com";
+const businessEmail = "foakanbi@gmail.com";
 
 const emailLink = document.getElementById("email-link");
 
