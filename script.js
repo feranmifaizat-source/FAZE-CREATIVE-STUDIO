@@ -174,7 +174,6 @@ contactForm.addEventListener("submit", function (event) {
 
 // WHATSAPP CONFIGURATION
 
-// Replace with your actual business WhatsApp number.
 
 const whatsappNumber = "234XXXXXXXXXX";
 
@@ -185,7 +184,7 @@ whatsappLink.href = `https://wa.me/${2348165188647}`;
 
 // EMAIL CONFIGURATION
 
-// Replace with your actual business Gmail.
+
 
 const businessEmail = "foakanbi@gmail.com";
 
